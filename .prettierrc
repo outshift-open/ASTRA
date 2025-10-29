@@ -1,0 +1,9 @@
+{
+  "printWidth": 120,
+  "tabWidth": 2,
+  "htmlWhitespaceSensitivity": "strict",
+  "bracketSameLine": true,
+  "proseWrap": "never",
+  "semi": false,
+  "singleQuote": true
+}
