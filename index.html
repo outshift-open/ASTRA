@@ -151,7 +151,7 @@
                   <div class="publication-links">
                     <span class="link-block">
                       <a
-                        href="https://arxiv.org"
+                        href="https://arxiv.org/abs/2510.26702"
                         target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
                         <span class="icon">
@@ -209,7 +209,7 @@
                 <p>
                   Given the unavailability of datasets centered on delegated authorization flows, particularly including
                   both semantically appropriate and inappropriate scope requests for a given task, we introduce here
-                  <b>ASTRA</b>
+                  <b>ASTRA</b> (<b>A</b>uthorization with <b>S</b>emantic <b>T</b>ask-based <b>R</b>estricted <b>A</b>ccess)
                   , a dataset for benchmarking semantic matching between task and scopes. Using this dataset, our
                   experiments show both the potential and current limitations of model-based matching, particularly as
                   the number of scopes needed for task completion increases. Our results highlight the need for further
@@ -233,10 +233,10 @@
                   <a href="https://github.com/outshift-open/ASTRA" target="_blank"> ASTRA data repository </a>
                   contains an open-source dataset for task-tool matching in the context of delegated authorization
                   flows, as described in our
-                  <a href="https://arxiv.org" target="_blank">paper</a>
+                  <a href="https://arxiv.org/abs/2510.26702" target="_blank">paper</a>
                   . The core data resides in the
                   <code>data/</code>
-                  directory, which is divided by task complexity:
+                  directory, which is organized by task complexity:
                   <code>01_tool</code>
                   ,
                   <code>02_tools</code>
@@ -290,7 +290,7 @@
                 <ul>
                   <li>
                     <strong>Enterprise MCP Servers</strong>
-                    : 12 high-quality, English-only servers, covering a range of 10-90 tools each.
+                    : 12 high-quality, English-only servers, each covering a range of 10 to 90 tools.
                   </li>
                   <li>
                     <strong>Synthetic Tasks</strong>
@@ -316,7 +316,7 @@
               <div class="content has-text-justified">
                 <p>
                   We evaluated two task-tool matching approaches on the ASTRA dataset: the Semantic Similarity Matcher
-                  (SemSimM) and the LLM Reasoning Matcher (LLM-ResM). SemSimM uses language model embeddings to compare
+                  (<b>SemSimM</b>) and the LLM Reasoning Matcher (<b>LLM-ResM</b>). SemSimM uses language model embeddings to compare
                   an idealized tool description, generated for the task, with the descriptions of available tools,
                   selecting the most semantically similar option if it exceeds a similarity threshold. While effective,
                   this method can struggle with large tool registries and tasks needing multiple tools, as it assesses
@@ -399,6 +399,36 @@
         </div>
       </section>
 
+      <!-- Collaboration and Context Section -->
+      <section class="section hero">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered has-text-centered">
+            <div class="column is-four-fifths">
+              <h2 class="title is-3">Collaboration and Context</h2>
+              <div class="content has-text-justified">
+                <p>
+                  ASTRA is part of Cisco’s broader research on Zero Trust Agency (ZTA), fine-grained, intent-aware delegated authorization for agentic applications,
+                  developed within <a href="https://outshift.cisco.com" target="_blank"><strong>Outshift by Cisco</strong></a>, the company’s incubation and innovation arm.
+                </p>
+                <p>
+                  This work also draws inspiration and collaboration from the <a href="https://agntcy.org" target="_blank"><strong>Linux Foundation AGNTCY</strong></a> project, which is building
+                  open infrastructure for the “Internet of Agents,” including identity services, verifiable credentials, and
+                  <strong>Tool-Based Access Control (TBAC)</strong>.
+                </p>
+                <p>Key contributions from these collaborations include:</p>
+                <ul>
+                  <li>Identity and Verifiable Credential Frameworks for agent authentication.</li>
+                  <li>
+                    <a href="https://agent-identity.outshift.com/" target="_blank">An open-source reference implementation</a> of TBAC (Tool-Based Access Control) – serving as a precursor to Task-Based Access Control – available via the Linux Foundation AGNTCY <a href="https://github.com/agntcy/identity-service" target="_blank">GitHub</a>.
+                  </li>
+                  <li>Real-world MCP Server configurations sourced and maintained through industry and research partnerships.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- Citation Introduction Section -->
       <section class="section hero">
         <div class="container is-max-desktop">
@@ -426,14 +456,14 @@
               <span class="copy-text">Copy</span>
             </button>
           </div>
-          <pre id="bibtex-code"><code>@misc{helou2025delegatedauthzforagents,
-  title={Delegated Authorization for Agents Constrained to Semantic Task-to-Scope Matching}
-  author={Majed El Helou and Chiara Troiani and Benjamin Ryder and Jean Diaconu and Hervé Muyal and Marcelo Yannuzzi},
-  year={2025},
-  eprint={0000.00000},
-  archivePrefix={arXiv},
-  primaryClass={cs.AI},
-  url={https://arxiv.org/}
+          <pre id="bibtex-code"><code>@misc{helou2025delegatedauthorizationagentsconstrained,
+      title={Delegated Authorization for Agents Constrained to Semantic Task-to-Scope Matching}, 
+      author={Majed El Helou and Chiara Troiani and Benjamin Ryder and Jean Diaconu and Hervé Muyal and Marcelo Yannuzzi},
+      year={2025},
+      eprint={2510.26702},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2510.26702}, 
 }</code></pre>
         </div>
       </section>
